@@ -58,3 +58,11 @@ switch(true){
     default:
         console.log("Nenhuma das opções, IMC invalido")
 }
+
+/*QUESTÃO 4 - Faça um programa que que faça uma repetição até 50 (usando for )apresentando a mensagem no a mensagem no
+console, o valor é:*/
+
+// Aqui está o laço de repetição 'for' indo até 50.
+for(let x = 0; x <= 50; x++){
+    console.log('O valor é igual a &{x}', x )
+}
