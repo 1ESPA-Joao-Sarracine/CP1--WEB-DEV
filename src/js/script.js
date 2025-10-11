@@ -19,17 +19,17 @@ console.log(VinhoRose)
 // QUESTÃO 2 - Como usar o operador os operadores( != , ==, >= ) em JavaScript? Exemplifique e demonstre a saída!
 
 // Primeiro declaramos as variaveis, inclusive queremos elas constante ate o final do codigo
-const a = 10
-const b = 20
-const c = 10
+const uvaRoxa = 10
+const uvaVerde = 20
+const garrafa = 10
 
 // Depois printamos para ver os resultados se deu verdadeiro ou falso
-console.log(c == a)
-console.log(a == b)
-console.log(b >= a)
-console.log(b != b)
-console.log(a <= b)
-console.log(c != a)
+console.log(garrafa == uvaRoxa)
+console.log(uvaRoxa == uvaVerde)
+console.log(uvaVerde >= uvaRoxa)
+console.log(uvaVerde != uvaVerde)
+console.log(uvaRoxa <= uvaVerde)
+console.log(garrafa != uvaRoxa)
 
 /* QUESTÃO 3 -  Escreva um programa(usando Switch case) que calcula o índice de massa corporal (IMC) de uma pessoa 
 e exibe uma mensagem indicando se ela está abaixo, no peso ideal ou acima do peso. Considere as 
@@ -47,13 +47,13 @@ console.log("Seu IMC é de =", IMC)
 //Agora usamos o switch case para identificar o IMC do usuario
 switch(true){
     case IMC <= 18.5:
-        console.log("Abaixo do peso")
+        console.log("Abaixo do peso, beba mais vinho!")
         break;
     case IMC <= 24.9 && IMC > 18.5:
-        console.log("Peso ideal")
+        console.log("Peso ideal, está bebendo vinho na quantidade certa!")
         break;
     case IMC > 24.9:
-        console.log("Acima do peso")
+        console.log("Acima do peso, está bebendo vinho demais!")
         break;
     default:
         console.log("Nenhuma das opções, IMC invalido")
@@ -64,7 +64,7 @@ console, o valor é:*/
 
 // Aqui está o laço de repetição 'for' indo até 50.
 for(let x = 0; x <= 50; x++){
-    console.log('O valor é igual a', x )
+    console.log('Compre', x, 'garrafas de vinho.' )
 }
 
 /*QUESTÃO 5 - Crie um programa que receba um nome de usuário e uma senha e verifique se eles correspondem aos
@@ -79,11 +79,11 @@ const senha = 1234
 
 //Testamos se a senha e o usuário são iguais as que queremos, caso sim login realizado com sucesso
 if( user === 'admin' && senha === 1234){
-    console.log('Login realizado com sucesso!')
+    console.log('Login realizado com sucesso, compre vinhos!')
 }
 //Caso não, falha na autentificação
 else{
-    console.log('Falha na autentificação')
+    console.log('Falha na autentificação, ainda não é possível comprar vinho!')
 }
 
 /*QUESTÃO 6- Vamos criar um programa que calcule a média de 7 notas e exiba uma mensagem indicando se o aluno
@@ -113,50 +113,50 @@ else{
 
 /*QUESTÃO 7- Crie um programa que declare a variável como String depois converta para float e em seguida apresente o tipo da variável.*/
 //Declarando variável
-var string ="6940"
+var vinhos ="6940"
 //Convertendo para float
-console.log(typeof parseFloat(string));
+console.log(typeof parseFloat(vinhos));
 
 /*QUESTÃO 8- CONVERTA de float para int usando parseInt OS SEGUINTES NÚMEROS.*/
 //A) 30.345
 //Declarando variável
-var float1 = 30.345
+var vinho1 = 30.345
 //Convertendo para int
-console.log(parseInt(float1));
+console.log(parseInt(vinho1));
 //B) 154.666
 //Declarando variável
-var float2 = 154.666
+var vinho2 = 154.666
 //Convertendo para int
-console.log(parseInt(float2));
+console.log(parseInt(vinho2));
 //C) 50.888
 //Declarando variável
-var float3 = 50.888
+var vinho3 = 50.888
 //Convertendo para int
-console.log(parseInt(float3));
+console.log(parseInt(vinho3));
 //D) 089.52
 //Declarando variável
-var float4 = 89.52
+var vinho4 = 89.52
 //Convertendo para int
-console.log(parseInt(float4));
+console.log(parseInt(vinho4));
 
 /*Questão 9-CONVERTA de String para float usando parseFloat OS SEGUINTES NÚMEROS*/
 //A) 30.345 
 //Declarando variável
-var string1 = "30.345"
+var uva1 = "30.345"
 //Convertendo para float
-console.log(parseFloat(string1));
+console.log(parseFloat(uva1));
 //B) 154.666
 //Declarando variável
-var string2 = "154.666"
+var uva2 = "154.666"
 //Convertendo para float
-console.log(parseFloat(string2));
+console.log(parseFloat(uva2));
 //C) 50.888
 //Declarando variável
-var string3 = "50.888"
+var uva3 = "50.888"
 //Convertendo para float
-console.log(parseFloat(string3));
+console.log(parseFloat(uva3));
 //D) 089.52
 //Declarando variável
-var string4 = "89.52"
+var uva4 = "89.52"
 //Convertendo para float
-console.log(parseFloat(string4));
+console.log(parseFloat(uva4));
