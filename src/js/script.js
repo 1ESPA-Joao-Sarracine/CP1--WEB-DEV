@@ -64,7 +64,7 @@ console, o valor é:*/
 
 // Aqui está o laço de repetição 'for' indo até 50.
 for(let x = 0; x <= 50; x++){
-    console.log('O valor é igual a &{x}', x )
+    console.log('O valor é igual a', x )
 }
 
 /*QUESTÃO 5 - Crie um programa que receba um nome de usuário e uma senha e verifique se eles correspondem aos
@@ -84,4 +84,29 @@ if( user === 'admin' && senha === 1234){
 //Caso não, falha na autentificação
 else{
     console.log('Falha na autentificação')
+}
+
+/*QUESTÃO 6- Vamos criar um programa que calcule a média de 7 notas e exiba uma mensagem indicando se o aluno
+foi aprovado ou reprovado. Considere que a média mínima para aprovação é 6. Exemplifique e demonstre
+a saída! */ 
+
+//Definimos as notas
+let n1 = 7.0
+let n2 = 8.0
+let n3 = 9.0
+let n4 = 9.0
+let n5 = 10.0
+let n6 = 9.0
+let n7 = 1.0
+
+//Calculamos a média das notas
+let media = (n1+n2+n3+n4+n5+n6+n7)/7
+
+//Caso a média das notas seja abaixo de 6 o vinho não vai para o mercado
+if(media <6){
+    console.log('Vinho reprovado!')
+}
+//Caso a média seja maior que 6 o vinho vai para o mercado
+else{
+    console.log('Vinho Aprovado!')
 }
