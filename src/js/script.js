@@ -110,3 +110,9 @@ if(media <6){
 else{
     console.log('Vinho Aprovado!')
 }
+
+/*QUESTÃO 7- Crie um programa que declare a variável como String depois converta para float e em seguida apresente o tipo da variável.*/
+//Declarando variável
+var string ="6940"
+//Convertendo para float
+console.log(typeof parseFloat(string));
