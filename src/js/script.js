@@ -66,3 +66,22 @@ console, o valor é:*/
 for(let x = 0; x <= 50; x++){
     console.log('O valor é igual a &{x}', x )
 }
+
+/*QUESTÃO 5 - Crie um programa que receba um nome de usuário e uma senha e verifique se eles correspondem aos
+dados de um usuário cadastrado. Considere que o usuário cadastrado possui nome de usuário "admin" e
+senha "1234". O programa deve exibir uma mensagem indicando se o login foi realizado com sucesso ou
+se houve falha de autenticação. Exemplifique e demonstre a saída! */
+
+//Definimos o usuário
+const user = 'admin'
+//Definimos a senha
+const senha = 1234
+
+//Testamos se a senha e o usuário são iguais as que queremos, caso sim login realizado com sucesso
+if( user === 'admin' && senha === 1234){
+    console.log('Login realizado com sucesso!')
+}
+//Caso não, falha na autentificação
+else{
+    console.log('Falha na autentificação')
+}
