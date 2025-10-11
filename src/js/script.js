@@ -15,3 +15,17 @@ console.log(VinhoBranco)
 // Aqui declaramos uma variável com valor
 var VinhoRose = "Vinheiro Agnello"
 console.log(VinhoRose)
+
+// QUESTÃO 2 - Como usar o operador os operadores( != , ==, >= ) em JavaScript? Exemplifique e demonstre a saída!
+
+//Primeiros
+const a = 10
+const b = 20
+const c = 10
+
+console.log(c == a)
+console.log(a == b)
+console.log(b >= a)
+console.log(b != b)
+console.log(a <= b)
+console.log(c != a)
