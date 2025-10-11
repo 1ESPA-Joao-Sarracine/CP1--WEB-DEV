@@ -116,3 +116,25 @@ else{
 var string ="6940"
 //Convertendo para float
 console.log(typeof parseFloat(string));
+
+/*QUESTÃO 8- CONVERTA de float para int usando parseInt OS SEGUINTES NÚMEROS.*/
+//A) 30.345
+//Declarando variável
+var float1 = 30.345
+//Convertendo para int
+console.log(parseInt(float1));
+//B) 154.666
+//Declarando variável
+var float2 = 154.666
+//Convertendo para int
+console.log(parseInt(float2));
+//C) 50.888
+//Declarando variável
+var float3 = 50.888
+//Convertendo para int
+console.log(parseInt(float3));
+//D) 089.52
+//Declarando variável
+var float4 = 089.52
+//Convertendo para int
+console.log(parseInt(float4));
