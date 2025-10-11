@@ -4,28 +4,57 @@
 // João Pedro Gonzales Camargo | RM: 568166
 
 /* QUESTÃO 1 - Como declarar uma variável com valor undefined, vazio e com valor em JavaScript? 
-Exemplifique e demonstre a saída do valor da variável! */
+Exemplifique e demonstre a saída do valor da variavel! */
 
 // Aqui declaramos uma variavel indefinida:
 var VinhoTinto 
 console.log(typeof VinhoTinto)
-// Aqui declaramos uma variável vazia
+// Aqui declaramos uma variavel vazia
 var VinhoBranco = " "
 console.log(VinhoBranco)
-// Aqui declaramos uma variável com valor
+// Aqui declaramos uma variavel com valor
 var VinhoRose = "Vinheiro Agnello"
 console.log(VinhoRose)
 
 // QUESTÃO 2 - Como usar o operador os operadores( != , ==, >= ) em JavaScript? Exemplifique e demonstre a saída!
 
-//Primeiros
+// Primeiro declaramos as variaveis, inclusive queremos elas constante ate o final do codigo
 const a = 10
 const b = 20
 const c = 10
 
+// Depois printamos para ver os resultados se deu verdadeiro ou falso
 console.log(c == a)
 console.log(a == b)
 console.log(b >= a)
 console.log(b != b)
 console.log(a <= b)
 console.log(c != a)
+
+/* QUESTÃO 3 -  Escreva um programa(usando Switch case) que calcula o índice de massa corporal (IMC) de uma pessoa 
+e exibe uma mensagem indicando se ela está abaixo, no peso ideal ou acima do peso. Considere as 
+seguintes faixas de IMC: abaixo de 18,5 (abaixo do peso), entre 18,5 e 24,9 (peso ideal) e acima de 24,9 
+(acima do peso). Exemplifique e demonstre a saída! */
+
+//Primeiro calculamos o IMC
+let peso = 70
+let altura = 1.75
+
+//Após declaramos a variavel do IMC
+let IMC = peso /(altura**2)
+console.log("Seu IMC é de =", IMC)
+
+//Agora usamos o switch case para identificar o IMC do usuario
+switch(true){
+    case IMC <= 18.5:
+        console.log("Abaixo do peso")
+        break;
+    case IMC <= 24.9 && IMC > 18.5:
+        console.log("Peso ideal")
+        break;
+    case IMC > 24.9:
+        console.log("Acima do peso")
+        break;
+    default:
+        console.log("Nenhuma das opções, IMC invalido")
+}
